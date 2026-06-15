@@ -737,6 +737,78 @@
     font-size:0.95rem;
   }
 
+  /* ===== Soluções por perfil ===== */
+  .modules-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:24px;
+  }
+
+  .module-card{
+    background:#0f1f35;
+    border:1px solid var(--border);
+    border-radius:16px;
+    padding:32px;
+    transition:border-color 0.2s ease;
+  }
+  .module-card:hover{
+    border-color:var(--orange);
+  }
+
+  .module-icon{
+    width:48px;height:48px;
+    margin-bottom:20px;
+  }
+  .module-icon svg{
+    width:48px;height:48px;
+  }
+
+  .module-card h3{
+    font-size:1.25rem;
+    font-weight:700;
+    margin-bottom:12px;
+  }
+
+  .module-card p{
+    color:var(--text-secondary);
+    font-size:0.96rem;
+    margin-bottom:16px;
+  }
+
+  .module-list{
+    list-style:none;
+    margin-bottom:20px;
+  }
+  .module-list li{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:var(--text-secondary);
+    font-size:0.92rem;
+    padding:6px 0;
+    border-bottom:1px solid var(--border);
+  }
+  .module-list li:last-child{border-bottom:none;}
+  .module-list li::before{
+    content:'';
+    width:6px;height:6px;
+    border-radius:50%;
+    background:var(--orange);
+    flex-shrink:0;
+  }
+
+  .module-link{
+    color:var(--orange);
+    font-weight:700;
+    font-size:0.95rem;
+    text-decoration:none;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    transition:gap 0.2s ease;
+  }
+  .module-link:hover{gap:10px;}
+
   /* ===== Planos ===== */
   .plans-grid{
     display:grid;
@@ -969,12 +1041,17 @@
     .platform-grid.reverse .platform-screen{order:2;}
     .problem-grid{grid-template-columns:1fr;}
     .stats-grid{grid-template-columns:1fr;gap:48px;}
+    .modules-grid{grid-template-columns:1fr;}
     .plans-grid{grid-template-columns:1fr;}
     .footer-grid{grid-template-columns:1fr 1fr;gap:32px;}
     .footer-grid > div:first-child{grid-column:1/-1;}
   }
 
   @media (max-width: 720px){
+    nav{padding:14px 16px;}
+    .logo img{height:28px;}
+    .nav-cta{gap:10px;}
+    .nav-cta .btn-sm{padding:8px 12px;font-size:0.75rem;}
     .nav-links{
       position:absolute;
       top:100%;
@@ -1001,6 +1078,7 @@
     .cta-final{padding:56px 24px;}
     .footer-grid{grid-template-columns:1fr;}
     .footer-bottom{flex-direction:column;text-align:center;}
+    .wa-float{width:50px;height:50px;bottom:16px;right:16px;}
   }
 </style>
 </head>
@@ -1416,21 +1494,100 @@
 <section class="section" id="solucoes">
   <div class="container">
     <div class="section-header center fade-in">
-      <span class="section-tag">Resultados em escala</span>
-      <h2 class="section-title">Operação sob controle, do primeiro litro ao último centavo</h2>
+      <span class="section-tag">Soluções por perfil</span>
+      <h2 class="section-title">Uma solução para cada perfil de operação</h2>
+      <p class="section-sub">A FLUEL se adapta à forma como o seu negócio trabalha — com módulos pensados para distribuidoras, redes de postos, TRRs e pontos de abastecimento.</p>
     </div>
-    <div class="stats-grid">
-      <div class="stat-card fade-in">
-        <div class="stat-value">+12 bi L</div>
-        <div class="stat-label">monitorados na plataforma</div>
+    <div class="modules-grid">
+      <div class="module-card fade-in">
+        <div class="module-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="20" width="14" height="12" rx="2" stroke="#f97316" stroke-width="1.5"/>
+            <path d="M18 16h18a4 4 0 0 1 4 4v12H18V16z" stroke="#f97316" stroke-width="1.5" stroke-linejoin="round"/>
+            <line x1="24" y1="16" x2="24" y2="32" stroke="#f97316" stroke-width="1.5"/>
+            <line x1="30" y1="16" x2="30" y2="32" stroke="#f97316" stroke-width="1.5"/>
+            <circle cx="11" cy="34" r="3" stroke="#f97316" stroke-width="1.5"/>
+            <circle cx="24" cy="34" r="3" stroke="#f97316" stroke-width="1.5"/>
+            <circle cx="34" cy="34" r="3" stroke="#f97316" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>Distribuidoras de Combustíveis</h3>
+        <p>Visibilidade total sobre suprimentos, estoque e margem em todas as bases — para o gestor decidir com dados, não com planilha.</p>
+        <ul class="module-list">
+          <li>Suprimentos e compras</li>
+          <li>Estoque por combustível</li>
+          <li>Logística e frete</li>
+          <li>Clientes e margem</li>
+          <li>Relatórios e Intelligence</li>
+        </ul>
+        <a href="https://wa.me/5511911394688?text=Olá!%20Quero%20conhecer%20a%20solução%20FLUEL%20para%20Distribuidoras%20de%20Combustíveis" class="module-link" target="_blank" rel="noopener">Conhecer solução para Distribuidoras →</a>
       </div>
-      <div class="stat-card fade-in">
-        <div class="stat-value">98,7%</div>
-        <div class="stat-label">de uptime na operação</div>
+
+      <div class="module-card fade-in">
+        <div class="module-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 16l18-8 18 8" stroke="#f97316" stroke-width="1.5" stroke-linejoin="round"/>
+            <line x1="6" y1="16" x2="42" y2="16" stroke="#f97316" stroke-width="1.5"/>
+            <line x1="12" y1="16" x2="12" y2="40" stroke="#f97316" stroke-width="1.5"/>
+            <line x1="36" y1="16" x2="36" y2="40" stroke="#f97316" stroke-width="1.5"/>
+            <rect x="20" y="22" width="8" height="14" rx="1" stroke="#f97316" stroke-width="1.5"/>
+            <line x1="6" y1="40" x2="42" y2="40" stroke="#f97316" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>Redes de Postos</h3>
+        <p>Acompanhe cada unidade da rede em tempo real e identifique rapidamente onde a margem está vazando.</p>
+        <ul class="module-list">
+          <li>Gestão por unidade</li>
+          <li>Estoque por posto</li>
+          <li>Recebimento de combustíveis</li>
+          <li>Preços de bomba</li>
+          <li>Margem por posto</li>
+        </ul>
+        <a href="https://wa.me/5511911394688?text=Olá!%20Quero%20conhecer%20a%20solução%20FLUEL%20para%20Redes%20de%20Postos" class="module-link" target="_blank" rel="noopener">Conhecer solução para Redes de Postos →</a>
       </div>
-      <div class="stat-card fade-in">
-        <div class="stat-value">-18%</div>
-        <div class="stat-label">de ruptura de estoque em média</div>
+
+      <div class="module-card fade-in">
+        <div class="module-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="14" width="24" height="18" rx="1" stroke="#f97316" stroke-width="1.5"/>
+            <path d="M28 20h8l6 6v6h-14V20z" stroke="#f97316" stroke-width="1.5" stroke-linejoin="round"/>
+            <circle cx="13" cy="34" r="3" stroke="#f97316" stroke-width="1.5"/>
+            <circle cx="35" cy="34" r="3" stroke="#f97316" stroke-width="1.5"/>
+            <line x1="16" y1="34" x2="32" y2="34" stroke="#f97316" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>TRR</h3>
+        <p>Gerencie clientes, entregas e frota em um único painel, com controle de estoque próprio e margem por cliente.</p>
+        <ul class="module-list">
+          <li>Clientes B2B</li>
+          <li>Pedidos e entregas</li>
+          <li>Frota e rotas</li>
+          <li>Estoque próprio</li>
+          <li>Margem por cliente</li>
+        </ul>
+        <a href="https://wa.me/5511911394688?text=Olá!%20Quero%20conhecer%20a%20solução%20FLUEL%20para%20TRR" class="module-link" target="_blank" rel="noopener">Conhecer solução para TRR →</a>
+      </div>
+
+      <div class="module-card fade-in">
+        <div class="module-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="8" width="20" height="30" rx="2" stroke="#f97316" stroke-width="1.5"/>
+            <rect x="14" y="13" width="12" height="8" rx="1" stroke="#f97316" stroke-width="1.5"/>
+            <line x1="14" y1="26" x2="26" y2="26" stroke="#f97316" stroke-width="1.5"/>
+            <line x1="14" y1="31" x2="26" y2="31" stroke="#f97316" stroke-width="1.5"/>
+            <path d="M30 20h4a2 2 0 0 1 2 2v12a3 3 0 1 1-6 0" stroke="#f97316" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Pontos de Abastecimento (PA)</h3>
+        <p>Controle tanques, frota própria e abastecimentos internos com auditoria automática e alertas de desvio.</p>
+        <ul class="module-list">
+          <li>Tanques e bombas</li>
+          <li>Veículos e equipamentos</li>
+          <li>Motoristas e operadores</li>
+          <li>Estoque e abastecimentos</li>
+          <li>Alertas e auditoria</li>
+        </ul>
+        <a href="https://wa.me/5511911394688?text=Olá!%20Quero%20conhecer%20a%20solução%20FLUEL%20para%20Pontos%20de%20Abastecimento" class="module-link" target="_blank" rel="noopener">Conhecer solução para PA →</a>
       </div>
     </div>
   </div>
